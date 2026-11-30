@@ -1,11 +1,11 @@
 // Replace the sample entries with her real artwork, filenames and descriptions.
 const artworks = [
-  {title:'Things that bloom',category:'Illustration',image:'assets/bloom.svg',description:'A little celebration of growing at your own pace.'},
-  {title:'Sunny side up',category:'Painting',image:'assets/sun.svg',description:'A daydream about warm afternoons and bright skies.'},
-  {title:'A little love',category:'Sketch',image:'assets/love.svg',description:'A playful collection of hearts, lines and tiny thoughts.'},
-  {title:'Peachy skies',category:'Painting',image:'assets/sky.svg',description:'Soft colours and shapes inspired by the end of a summer day.'},
-  {title:'Strawberry daydream',category:'Illustration',image:'assets/berry.svg',description:'Something sweet, a little silly and full of colour.'},
-  {title:'Little moon',category:'Sketch',image:'assets/moon.svg',description:'A quiet little sketch for the night-time thinkers.'}
+  {title:'Things that bloom',category:'Illustration',image:'bloom.svg',description:'A little celebration of growing at your own pace.'},
+  {title:'Sunny side up',category:'Painting',image:'sun.svg',description:'A daydream about warm afternoons and bright skies.'},
+  {title:'A little love',category:'Sketch',image:'love.svg',description:'A playful collection of hearts, lines and tiny thoughts.'},
+  {title:'Peachy skies',category:'Painting',image:'sky.svg',description:'Soft colours and shapes inspired by the end of a summer day.'},
+  {title:'Strawberry daydream',category:'Illustration',image:'berry.svg',description:'Something sweet, a little silly and full of colour.'},
+  {title:'Little moon',category:'Sketch',image:'moon.svg',description:'A quiet little sketch for the night-time thinkers.'}
 ];
 const pages = [...document.querySelectorAll('[data-page]')];
 const navigation = [...document.querySelectorAll('[data-nav]')];
